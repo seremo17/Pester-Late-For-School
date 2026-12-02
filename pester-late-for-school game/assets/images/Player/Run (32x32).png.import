@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c730ujsiyv64t"
-path="res://.godot/imported/Fall (32x32).png-06c6229693b5a40cb4a61fe20ad19108.ctex"
+uid="uid://cw1otxpg0wh50"
+path="res://.godot/imported/Run (32x32).png-9880a825ee591b0074cbc24d47b7ca1d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/Pink Man/Fall (32x32).png"
-dest_files=["res://.godot/imported/Fall (32x32).png-06c6229693b5a40cb4a61fe20ad19108.ctex"]
+source_file="res://assets/images/Player/Run (32x32).png"
+dest_files=["res://.godot/imported/Run (32x32).png-9880a825ee591b0074cbc24d47b7ca1d.ctex"]
 
 [params]
 

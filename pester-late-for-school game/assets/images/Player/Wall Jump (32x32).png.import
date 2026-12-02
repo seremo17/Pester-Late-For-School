@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dv3iyeecwqcvq"
-path="res://.godot/imported/Hit (32x32).png-cf23d33060e9ad19c119be271b33dc7a.ctex"
+uid="uid://dnct44t60ne5r"
+path="res://.godot/imported/Wall Jump (32x32).png-da0d6e855cbfe836c551a91e90d2d953.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/Pink Man/Hit (32x32).png"
-dest_files=["res://.godot/imported/Hit (32x32).png-cf23d33060e9ad19c119be271b33dc7a.ctex"]
+source_file="res://assets/images/Player/Wall Jump (32x32).png"
+dest_files=["res://.godot/imported/Wall Jump (32x32).png-da0d6e855cbfe836c551a91e90d2d953.ctex"]
 
 [params]
 

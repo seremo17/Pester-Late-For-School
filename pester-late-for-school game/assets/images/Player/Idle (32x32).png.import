@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cw1otxpg0wh50"
-path="res://.godot/imported/Run (32x32).png-d1a81ad2c63f4ac24965355b9c25d86e.ctex"
+uid="uid://cvgijvb4nrvun"
+path="res://.godot/imported/Idle (32x32).png-c60dba63da3219e825f93e9b86d813da.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/Pink Man/Run (32x32).png"
-dest_files=["res://.godot/imported/Run (32x32).png-d1a81ad2c63f4ac24965355b9c25d86e.ctex"]
+source_file="res://assets/images/Player/Idle (32x32).png"
+dest_files=["res://.godot/imported/Idle (32x32).png-c60dba63da3219e825f93e9b86d813da.ctex"]
 
 [params]
 
