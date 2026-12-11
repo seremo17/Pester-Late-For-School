@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://b30of8o7vj7hf"]
+
+[ext_resource type="Texture2D" uid="uid://csvafgt7r65u8" path="res://assets/images/Snail/Ivise (32x32)-export.png" id="1_84oqu"]
+[ext_resource type="Script" uid="uid://br4kklccmhdm0" path="res://scripts/ivise.gd" id="1_wqwcj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wqwcj"]
+atlas = ExtResource("1_84oqu")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e7ku5"]
+atlas = ExtResource("1_84oqu")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlc5a"]
+atlas = ExtResource("1_84oqu")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1wmyp"]
+atlas = ExtResource("1_84oqu")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6gbjf"]
+atlas = ExtResource("1_84oqu")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1hvnr"]
+atlas = ExtResource("1_84oqu")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ltxde"]
+atlas = ExtResource("1_84oqu")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dgiml"]
+atlas = ExtResource("1_84oqu")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gqid8"]
+atlas = ExtResource("1_84oqu")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u2w6b"]
+atlas = ExtResource("1_84oqu")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bn03q"]
+atlas = ExtResource("1_84oqu")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fdumh"]
+atlas = ExtResource("1_84oqu")
+region = Rect2(352, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8vil8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wqwcj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e7ku5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlc5a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1wmyp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6gbjf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1hvnr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ltxde")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dgiml")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gqid8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u2w6b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bn03q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fdumh")
+}],
+"loop": true,
+"name": &"running",
+"speed": 19.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3olne"]
+radius = 12.0
+height = 28.0
+
+[node name="Ivise" type="Area2D" unique_id=237996091]
+script = ExtResource("1_wqwcj")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2066371816]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_8vil8")
+animation = &"running"
+autoplay = "running"
+frame = 10
+frame_progress = 0.9065228
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2070571809]
+position = Vector2(-1, 3)
+shape = SubResource("CapsuleShape2D_3olne")
+
+[node name="Timer" type="Timer" parent="." unique_id=857869683]
+wait_time = 3.0
+autostart = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

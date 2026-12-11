@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://dj6lfhrwm3c2e" path="res://assets/images/Player/Jump (32x32).png" id="3_sweqy"]
 [ext_resource type="Texture2D" uid="uid://cw1otxpg0wh50" path="res://assets/images/Player/Run (32x32).png" id="4_2hs0m"]
 [ext_resource type="AudioStream" uid="uid://dq1ddpl3iflhx" path="res://assets/sounds/jump.wav" id="6_2hs0m"]
+[ext_resource type="AudioStream" uid="uid://bd7tcppxv14tr" path="res://assets/sounds/death.wav" id="7_1jxqw"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sweqy"]
 atlas = ExtResource("1_hqtel")
@@ -254,8 +255,10 @@ script = ExtResource("1_sweqy")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1229160657]
 sprite_frames = SubResource("SpriteFrames_sh265")
-animation = &"running"
+animation = &"dying"
 autoplay = "idle"
+frame = 3
+frame_progress = 0.15033785
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1917587411]
 position = Vector2(0, 1.6666667)
@@ -263,3 +266,6 @@ shape = SubResource("CapsuleShape2D_sweqy")
 
 [node name="JumpSound" type="AudioStreamPlayer2D" parent="." unique_id=1746983689]
 stream = ExtResource("6_2hs0m")
+
+[node name="Death Sound" type="AudioStreamPlayer2D" parent="." unique_id=1258194535]
+stream = ExtResource("7_1jxqw")
