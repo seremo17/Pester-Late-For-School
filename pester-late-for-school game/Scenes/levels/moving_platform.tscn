@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://d11y7dldp4cwt"]
+
+[ext_resource type="Texture2D" uid="uid://dpde64acalpy0" path="res://assets/images/Background/white pixel car.png" id="1_s7k2t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7dvcj"]
+size = Vector2(108.5, 19.789047)
+
+[sub_resource type="Animation" id="Animation_s82ta"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_mcqfq"]
+resource_name = "move"
+length = 3.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.96666664, 1.8333334, 2.4333334, 2.9333334, 4.4333334, 5.6666665),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(100, 0), Vector2(100, 0), Vector2(1000, 0), Vector2(1000, 0), Vector2(-100, 0), Vector2(1000, 0), Vector2(1000, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ko1yo"]
+_data = {
+&"RESET": SubResource("Animation_s82ta"),
+&"move": SubResource("Animation_mcqfq")
+}
+
+[node name="MovingPlatform" type="Node2D" unique_id=487879027]
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=1834381497]
+
+[node name="Sprite2D" type="Sprite2D" parent="AnimatableBody2D" unique_id=436950614]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_s7k2t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=204098937]
+position = Vector2(-36.5, -49)
+shape = SubResource("RectangleShape2D_7dvcj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D/CollisionShape2D" unique_id=1239391425]
+position = Vector2(-103.5, 39)
+shape = SubResource("RectangleShape2D_7dvcj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D/CollisionShape2D/CollisionShape2D" unique_id=285814624]
+position = Vector2(263, 4)
+rotation = 0.049618255
+shape = SubResource("RectangleShape2D_7dvcj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D/CollisionShape2D/CollisionShape2D/CollisionShape2D" unique_id=2106936404]
+position = Vector2(-70.70741, -12.508452)
+rotation = 0.50973123
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_7dvcj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D/CollisionShape2D/CollisionShape2D/CollisionShape2D/CollisionShape2D" unique_id=1246559703]
+position = Vector2(-141.01157, 98.89763)
+rotation = 1.7604967
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_7dvcj")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatableBody2D" unique_id=525245335]
+libraries/ = SubResource("AnimationLibrary_ko1yo")
+autoplay = &"move"
